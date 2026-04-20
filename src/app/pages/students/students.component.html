@@ -1,0 +1,4 @@
+<app-student-table
+  [students]="(students$ | async) ?? []"
+  (delete)="onDelete($event)">
+</app-student-table>

@@ -1,0 +1,34 @@
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Age</th>
+      <th>Department</th>
+      <th>GPA</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let s of students">
+      <td>{{s.id}}</td>
+      <td>{{s.firstName}} {{s.lastName}}</td>
+      <td>{{s.age}}</td>
+      <td>{{s.department}}</td>
+      <td>{{s.GPA}}</td>
+
+      <td>
+        <button class="btn btn-info me-2"
+          [routerLink]="['/student', s.id]">
+          <i class="fa fa-eye"></i>
+        </button>
+
+        <button class="btn btn-danger"
+          (click)="delete.emit(s.id)">
+          <i class="fa fa-trash"></i>
+        </button>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,35 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" routerLink="/home">
+      <i class="fa fa-graduation-cap me-2"></i>
+      Student System
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div id="nav" class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/home" routerLinkActive="active">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/students" routerLinkActive="active">Students</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link btn btn-success text-white ms-2 px-3"
+             routerLink="/add-student">
+            <i class="fa fa-plus me-1"></i> Add Student
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
